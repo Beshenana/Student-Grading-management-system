@@ -1,0 +1,161 @@
+
+/* =================================
+   SGMS AUTHENTICATION STYLES
+================================= */
+
+/* Authentication Page */
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #F5F7FA;
+}
+
+/* Authentication Container */
+.auth-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Authentication Heading */
+.auth-container h2 {
+    color: #0C447C;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 27px;
+}
+
+.auth-description {
+    text-align: center;
+    color: #64748B;
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Input Fields */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    background: #FFFFFF;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #0C447C;
+    box-shadow: 0 0 0 3px rgba(12, 68, 124, 0.12);
+}
+
+/* Buttons */
+.auth-button {
+    width: 100%;
+    padding: 13px;
+    background: #0C447C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.auth-button:hover {
+    background: #08345F;
+}
+
+/* Links */
+.auth-links {
+    text-align: center;
+    margin-top: 22px;
+    line-height: 2;
+}
+
+.auth-links a {
+    color: #0C447C;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-links a:hover {
+    color: #1D9E75;
+    text-decoration: underline;
+}
+
+/* Information Message */
+.auth-notice {
+    padding: 12px;
+    margin-top: 18px;
+    background: #EAF7F1;
+    color: #166534;
+    border-left: 4px solid #1D9E75;
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.form-actions button {
+    flex: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .auth-container {
+        margin: 25px 15px;
+        padding: 25px 20px;
+    }
+
+    .auth-container h2 {
+        font-size: 23px;
+    }
+}
+
+
+/* Secondary Button */
+.form-actions button[type="reset"] {
+    background: #64748B;
+}
+
+.form-actions button[type="reset"]:hover {
+    background: #475569;
+}
+
+/* Important Information List */
+.auth-notice ul {
+    margin: 10px 0 0 20px;
+}
+
+.auth-notice li {
+    margin-bottom: 7px;
+}

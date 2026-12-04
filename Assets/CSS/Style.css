@@ -1,0 +1,299 @@
+
+/* =====================================
+   SGMS - GLOBAL STYLES
+   Haramaya University
+===================================== */
+
+/* 1. Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Color Variables */
+:root {
+    --primary-color: #0C447C;
+    --secondary-color: #1D9E75;
+    --accent-color: #5DCAA5;
+    --background-color: #F5F7FA;
+    --white-color: #FFFFFF;
+    --text-color: #263445;
+    --muted-color: #64748B;
+}
+
+/* 3. Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* 4. Header */
+.main-header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 20px 7%;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+} 
+
+.header-logo {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    background-color: var(--white-color);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.header-text h1 {
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+.header-text p {
+    color: var(--accent-color);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.header-description {
+    margin-top: 12px;
+    color: #E2EAF2;
+    font-size: 14px;
+}
+
+/* 5. Navigation */
+.main-nav {
+    background-color: var(--white-color);
+    padding: 0 7%;
+    border-bottom: 1px solid #E2E8F0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-link {
+    display: inline-block;
+    padding: 16px 5px;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--secondary-color);
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+/* 6. Main Content */
+.main-content {
+    width: 86%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* 7. Welcome / Hero Section */
+.hero-section {
+    background: linear-gradient(
+        120deg,
+        var(--white-color),
+        #E8F5F1
+    );
+    padding: 65px 50px;
+    border-radius: 16px;
+    border-left: 6px solid var(--secondary-color);
+    box-shadow: 0 5px 20px rgba(12, 68, 124, 0.08);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-content h2 {
+    color: var(--primary-color);
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: var(--muted-color);
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* 8. Primary Button */
+.primary-button {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    text-decoration: none;
+    padding: 13px 28px;
+    margin-top: 15px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+/* 9. System Modules */
+.modules-section {
+    margin-top: 55px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    color: var(--primary-color);
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: var(--muted-color);
+}
+
+/* 10. Module Container */
+.module-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* 11. Module Cards */
+.module-card {
+    background-color: var(--white-color);
+    padding: 30px 25px;
+    border-radius: 12px;
+    border-top: 4px solid var(--secondary-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.module-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(12, 68, 124, 0.12);
+}
+
+.module-card h3 {
+    color: var(--primary-color);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.module-card p {
+    color: var(--muted-color);
+    font-size: 15px;
+}
+
+/* 12. Footer */
+.main-footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 22px;
+    margin-top: 60px;
+}
+
+.main-footer p {
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+/* 13. Responsive Design */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .module-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-content {
+        width: 90%;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 600px) {
+    .main-header {
+        padding: 18px 5%;
+    }
+
+    .header-brand {
+        gap: 12px;
+    }
+
+    .header-logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .header-text h1 {
+        font-size: 18px;
+    }
+
+    .header-text p {
+        font-size: 13px;
+    }
+
+    .header-description {
+        font-size: 12px;
+    }
+
+    .main-nav {
+        padding: 0 5%;
+    }
+
+    .nav-list {
+        gap: 20px;
+    }
+
+    .main-content {
+        width: 90%;
+        margin: 25px auto;
+    }
+
+    .hero-section {
+        padding: 35px 22px;
+    }
+
+    .hero-content h2 {
+        font-size: 27px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .modules-section {
+        margin-top: 40px;
+    }
+
+    .module-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+}
