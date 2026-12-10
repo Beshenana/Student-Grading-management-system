@@ -4,135 +4,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Manage Students - SGMS</title>
+
+    <link rel="stylesheet" href="../../Assets/CSS/Style.css">
+    <link rel="stylesheet" href="../../Assets/CSS/Admin.css">
 </head>
-<body>
 
-    <header>
-        <h1>Student Grading Management System</h1>
-        <h2>Manage Students</h2>
-    </header>
+<body class="admin-page">
 
-    <nav>
-        <ul>
-            <li><a href="../../index.html">Home</a></li>
-            <li><a href="admin-dashboard.html">Dashboard</a></li>
-            <li><a href="manage-students.html">Manage Students</a></li>
-            <li><a href="manage-instructors.html">Manage Instructors</a></li>
-            <li><a href="manage-courses.html">Manage Courses</a></li>
-            <li><a href="manage-users.html">Manage Users</a></li>
-            <li><a href="../Authentication/login.html">Logout</a></li>
-        </ul>
-    </nav>
+    <div class="admin-layout">
 
-    <main>
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
 
-        <section>
-            <h2>Student Registration Requests</h2>
+            <div class="sidebar-brand">
+                <img src="../../Assets/Images/Logo.jpg"
+                     alt="SGMS Logo"
+                     width="75"
+                     height="75">
 
-            <p>
-                Review student registration information before approving
-                or rejecting account requests.
-            </p>
+                <h2>SGMS Admin</h2>
+                <p>Haramaya University</p>
+            </div>
 
-            <table border="1">
-                <caption>Pending Student Registration Requests</caption>
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="manage-students.html" class="active">Manage Students</a>
+                <a href="manage-instructors.html">Manage Instructors</a>
+                <a href="manage-courses.html">Manage Courses</a>
+                <a href="manage-users.html">Manage Users</a>
+                <a href="../../index.html">Home</a>
+                <a href="../Authentication/login.html">Logout</a>
+            </nav>
 
-                <thead>
-                    <tr>
-                        <th>Student ID</th>
-                        <th>Full Name</th>
-                        <th>Email</th>
-                        <th>Department</th>
-                        <th>Year of Study</th>
-                        <th>Status</th>
-                        <th>Action</th>
-                    </tr>
-                </thead>
+        </aside>
 
-                <tbody>
-                    <tr>
-                        <td>HU001</td>
-                        <td>Abebe Bekele</td>
-                        <td>abebe@example.com</td>
-                        <td>Computer Science</td>
-                        <td>3</td>
-                        <td>Pending</td>
-                        <td>
-                            <button type="button">Approve</button>
-                            <button type="button">Reject</button>
-                        </td>
-                    </tr>
+        <!-- Main Content -->
+        <div class="admin-main">
 
-                    <tr>
-                        <td>HU002</td>
-                        <td>Almaz Kebede</td>
-                        <td>almaz@example.com</td>
-                        <td>Information Technology</td>
-                        <td>2</td>
-                        <td>Pending</td>
-                        <td>
-                            <button type="button">Approve</button>
-                            <button type="button">Reject</button>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+            <header class="admin-topbar">
+                <h1>Manage Students</h1>
+                <div class="admin-profile">
+                    Administrator | SGMS
+                </div>
+            </header>
 
-        <section>
-            <h2>Approved Student Records</h2>
+            <main class="admin-content">
 
-            <p>
-                View and manage students whose registration requests
-                have been approved.
-            </p>
+                <!-- Welcome Section -->
+                <section class="admin-welcome">
+                    <h2>Student Management</h2>
+                    <p>
+                        Review student registrations and manage approved
+                        student accounts.
+                    </p>
+                </section>
 
-            <table border="1">
-                <caption>Registered Students (Demonstration Data)</caption>
+                <!-- Pending Student Requests -->
+                <section class="admin-section">
 
-                <thead>
-                    <tr>
-                        <th>Student ID</th>
-                        <th>Full Name</th>
-                        <th>Gender</th>
-                        <th>Department</th>
-                        <th>Academic Year</th>
-                        <th>Email</th>
-                        <th>Account Status</th>
-                    </tr>
-                </thead>
+                    <h2>Student Registration Requests</h2>
 
-                <tbody>
-                    <tr>
-                        <td>HU003</td>
-                        <td>Hassan Ahmed</td>
-                        <td>Male</td>
-                        <td>Computer Science</td>
-                        <td>4</td>
-                        <td>hassan@example.com</td>
-                        <td>Active</td>
-                    </tr>
+                    <p>
+                        Review student registration information before
+                        approving or rejecting account requests.
+                    </p>
 
-                    <tr>
-                        <td>HU004</td>
-                        <td>Fatuma Ali</td>
-                        <td>Female</td>
-                        <td>Information Technology</td>
-                        <td>3</td>
-                        <td>fatuma@example.com</td>
-                        <td>Active</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+                    <div class="table-wrapper">
 
-    </main>
+                        <table class="admin-table">
 
-    <footer>
-        <p>&copy; 2026 Student Grading Management System</p>
-        <p>Haramaya University</p>
-    </footer>
+                            <caption>
+                                Pending Student Registration Requests
+                            </caption>
 
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Full Name</th>
+                                    <th>Email</th>
+                                    <th>Department</th>
+                                    <th>Year of Study</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>HU001</td>
+                                    <td>Abebe Bekele</td>
+                                    <td>abebe@example.com</td>
+                                    <td>Computer Science</td>
+                                    <td>3</td>
+
+                                    <td>
+                                        <span class="status status-pending">
+                                            Pending
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button type="button"
+                                                class="admin-button admin-button-success">
+                                            Approve
+                                        </button>
+
+                                        <button type="button"
+                                                class="admin-button admin-button-danger">
+                                            Reject
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>HU002</td>
+                                    <td>Almaz Kebede</td>
+                                    <td>almaz@example.com</td>
+                                    <td>Information Technology</td>
+                                    <td>2</td>
+
+                                    <td>
+                                        <span class="status status-pending">
+                                            Pending
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button type="button"
+                                                class="admin-button admin-button-success">
+                                            Approve
+                                        </button>
+
+                                        <button type="button"
+                                                class="admin-button admin-button-danger">
+                                            Reject
+                                        </button>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+                <!-- Approved Student Records -->
+                <section class="admin-section">
+
+                    <h2>Approved Student Records</h2>
+
+                    <p>
+                        View and manage students whose registration
+                        requests have been approved.
+                    </p>
+
+                    <div class="table-wrapper">
+
+                        <table class="admin-table">
+
+                            <caption>
+                                Registered Students (Demonstration Data)
+                            </caption>
+
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Full Name</th>
+                                    <th>Gender</th>
+                                    <th>Department</th>
+                                    <th>Academic Year</th>
+                                    <th>Email</th>
+                                    <th>Account Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>HU003</td>
+                                    <td>Hassan Ahmed</td>
+                                    <td>Male</td>
+                                    <td>Computer Science</td>
+                                    <td>4</td>
+                                    <td>hassan@example.com</td>
+
+                                    <td>
+                                        <span class="status status-approved">
+                                            Active
+                                        </span>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>HU004</td>
+                                    <td>Fatuma Ali</td>
+                                    <td>Female</td>
+                                    <td>Information Technology</td>
+                                    <td>3</td>
+                                    <td>fatuma@example.com</td>
+
+                                    <td>
+                                        <span class="status status-approved">
+                                            Active
+                                        </span>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+            <footer class="main-footer">
+                <p>&copy; 2026 Student Grading Management System</p>
+                <p>Haramaya University</p>
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <script src="../../Assets/JS/Main.js" defer></script>
+    <script src="../../Assets/JS/Admin.js" defer></script>
 </body>
 </html>

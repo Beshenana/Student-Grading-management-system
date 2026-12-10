@@ -5,109 +5,219 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grade Report - SGMS</title>
+
+    <link rel="stylesheet" href="../../Assets/CSS/Style.css">
+    <link rel="stylesheet" href="../../Assets/CSS/Student.css">
 </head>
-<body>
 
-    <header>
-        <h1>Student Grading Management System</h1>
-        <h2>Academic Grade Report</h2>
-    </header>
+<body class="student-page">
 
-    <nav>
-        <ul>
-            <li><a href="../../index.html">Home</a></li>
-            <li><a href="student-dashboard.html">Dashboard</a></li>
-            <li><a href="academic-results.html">Academic Results</a></li>
-            <li><a href="grade-report.html">Grade Report</a></li>
-            <li><a href="grade-review.html">Grade Review</a></li>
-            <li><a href="../Authentication/login.html">Logout</a></li>
-        </ul>
-    </nav>
+    <div class="student-layout">
 
-    <main>
+        <!-- Sidebar -->
+        <aside class="student-sidebar">
 
-        <section>
-            <h2>Student Details</h2>
+            <div class="sidebar-brand">
+                <img src="../../Assets/Images/Logo.jpg" alt="SGMS Logo">
+                <h2>SGMS</h2>
+            </div>
 
-            <p><strong>Student Name:</strong> Abebe Bekele</p>
-            <p><strong>Student ID:</strong> HU001</p>
-            <p><strong>Department:</strong> Computer Science</p>
-            <p><strong>Academic Year:</strong> 2026/2027</p>
-        </section>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="student-dashboard.html">Dashboard</a></li>
+                    <li><a href="academic-results.html">Academic Results</a></li>
+                    <li><a href="grade-report.html" class="active">Grade Report</a></li>
+                    <li><a href="grade-review.html">Grade Review</a></li>
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="../Authentication/login.html">Logout</a></li>
+                </ul>
+            </nav>
 
-        <section>
-            <h2>Academic Performance Summary</h2>
+        </aside>
 
-            <table border="1">
-                <caption>Grade Summary (Demonstration Data)</caption>
+        <!-- Main Area -->
+        <div class="student-main">
 
-                <thead>
-                    <tr>
-                        <th>Course Code</th>
-                        <th>Course Title</th>
-                        <th>Credit Hours</th>
-                        <th>Marks</th>
-                        <th>Grade</th>
-                    </tr>
-                </thead>
+            <header class="student-topbar">
+                <h1>Academic Grade Report</h1>
 
-                <tbody>
-                    <tr>
-                        <td>CS301</td>
-                        <td>Data Structures and Algorithms</td>
-                        <td>3</td>
-                        <td>84</td>
-                        <td>A</td>
-                    </tr>
+                <div class="student-profile">
+                    Welcome, Student
+                </div>
+            </header>
 
-                    <tr>
-                        <td>CS302</td>
-                        <td>Database Systems</td>
-                        <td>3</td>
-                        <td>75</td>
-                        <td>B</td>
-                    </tr>
+            <main class="student-content">
 
-                    <tr>
-                        <td>IT201</td>
-                        <td>Web Programming</td>
-                        <td>3</td>
-                        <td>89</td>
-                        <td>A</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+                <!-- Report Introduction -->
+                <section class="student-welcome">
+                    <h2>My Academic Report</h2>
+                    <p>
+                        Review your academic information, course grades,
+                        and overall performance for the selected academic year.
+                    </p>
+                </section>
 
-        <section>
-            <h2>Overall Performance</h2>
+                <!-- Student Details -->
+                <section class="student-section">
 
-            <p><strong>Total Registered Credits:</strong> 9</p>
-            <p><strong>Completed Courses:</strong> 3</p>
-            <p><strong>Average Mark:</strong> 82.67%</p>
+                    <h2>Student Details</h2>
 
-            <p>
-                Note: This is a demonstration report.
-                Official GPA calculations will depend on the
-                approved grading scale and academic rules.
-            </p>
-        </section>
+                    <div class="student-details-grid">
 
-        <section>
-            <h2>Report Actions</h2>
+                        <div class="student-detail-item">
+                            <span>Student Name</span>
+                            <strong>Abebe Bekele</strong>
+                        </div>
 
-            <button type="button" onclick="window.print()">
-                Print Grade Report
-            </button>
+                        <div class="student-detail-item">
+                            <span>Student ID</span>
+                            <strong>HU001</strong>
+                        </div>
 
-        </section>
+                        <div class="student-detail-item">
+                            <span>Department</span>
+                            <strong>Computer Science</strong>
+                        </div>
 
-    </main>
+                        <div class="student-detail-item">
+                            <span>Academic Year</span>
+                            <strong>2026/2027</strong>
+                        </div>
 
-    <footer>
-        <p>&copy; 2026 Student Grading Management System</p>
-        <p>Haramaya University</p>
-    </footer>
+                    </div>
 
+                </section>
+
+                <!-- Grade Summary -->
+                <section class="student-section">
+
+                    <h2>Academic Performance Summary</h2>
+
+                    <div class="student-table-wrapper">
+
+                        <table class="student-table">
+
+                            <caption>
+                                Grade Summary (Demonstration Data)
+                            </caption>
+
+                            <thead>
+                                <tr>
+                                    <th>Course Code</th>
+                                    <th>Course Title</th>
+                                    <th>Credit Hours</th>
+                                    <th>Marks</th>
+                                    <th>Grade</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td><strong>CS301</strong></td>
+                                    <td>Data Structures and Algorithms</td>
+                                    <td>3</td>
+                                    <td>84</td>
+                                    <td>A</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>CS302</strong></td>
+                                    <td>Database Systems</td>
+                                    <td>3</td>
+                                    <td>75</td>
+                                    <td>B</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>IT201</strong></td>
+                                    <td>Web Programming</td>
+                                    <td>3</td>
+                                    <td>89</td>
+                                    <td>A</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+                <!-- Overall Performance -->
+                <section class="student-section">
+
+                    <h2>Overall Performance</h2>
+
+                    <div class="student-stats">
+
+                        <article class="student-stat-card">
+                            <h3>Total Registered Credits</h3>
+                            <p>9</p>
+                        </article>
+
+                        <article class="student-stat-card">
+                            <h3>Completed Courses</h3>
+                            <p>3</p>
+                        </article>
+
+                        <article class="student-stat-card">
+                            <h3>Average Mark</h3>
+                            <p>82.67%</p>
+                        </article>
+
+                        <article class="student-stat-card">
+                            <h3>Academic Status</h3>
+                            <p class="student-performance-status">Good</p>
+                        </article>
+
+                    </div>
+
+                    <p class="student-report-note">
+                        Note: This is a demonstration report.
+                        Official GPA calculations will depend on the
+                        approved grading scale and academic rules.
+                    </p>
+
+                </section>
+
+                <!-- Report Actions -->
+                <section class="student-section student-no-print">
+
+                    <h2>Report Actions</h2>
+
+                    <div class="student-form-actions">
+
+                        <button
+                            type="button"
+                            class="student-button student-button-success"
+                            onclick="window.print()"
+                        >
+                            Print Grade Report
+                        </button>
+
+                        <a href="academic-results.html" class="student-button">
+                            Back to Academic Results
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+            <footer class="main-footer student-no-print">
+                <p>
+                    &copy; 2026 Student Grading Management System.
+                    Haramaya University.
+                </p>
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <script src="../../Assets/JS/Main.js" defer></script>
+    <script src="../../Assets/JS/Student.js" defer></script>
 </body>
 </html>

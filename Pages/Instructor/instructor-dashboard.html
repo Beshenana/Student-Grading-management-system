@@ -1,119 +1,212 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Instructor Dashboard - SGMS</title>
-</head>
-<body>
 
-      <div class="logo">
-      <img
-        src="../../Assets/Images/Logo.jpg"
-        alt="SGMS Logo"
-        width="100"
-        height="100"
-      />
+    <link rel="stylesheet" href="../../Assets/CSS/Style.css">
+    <link rel="stylesheet" href="../../Assets/CSS/Instructor.css">
+</head>
+
+<body class="instructor-page">
+
+    <div class="instructor-layout">
+
+        <!-- Sidebar -->
+        <aside class="instructor-sidebar">
+
+            <div class="sidebar-brand">
+                <img
+                    src="../../Assets/Images/Logo.jpg"
+                    alt="SGMS Logo"
+                    width="60"
+                    height="60"
+                >
+                <h2>SGMS</h2>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="instructor-dashboard.html" class="active">
+                            Dashboard
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="enter-grades.html">
+                            Enter Grades
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="grade-records.html">
+                            Grade Records
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="../../index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="../Authentication/login.html">
+                            Logout
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <div class="instructor-main">
+
+            <!-- Topbar -->
+            <header class="instructor-topbar">
+                <h1>Instructor Dashboard</h1>
+
+                <div class="instructor-profile">
+                    <span>Welcome, Instructor</span>
+                </div>
+            </header>
+
+            <main class="instructor-content">
+
+                <!-- Welcome Section -->
+                <section class="instructor-welcome">
+                    <h2>Teaching Overview</h2>
+                    <p>
+                        Manage your assigned courses, monitor student grades,
+                        and keep track of your teaching activities.
+                    </p>
+                </section>
+
+                <!-- Statistics -->
+                <section class="instructor-stats">
+
+                    <article class="instructor-stat-card">
+                        <h3>Assigned Courses</h3>
+                        <p>3</p>
+                    </article>
+
+                    <article class="instructor-stat-card">
+                        <h3>Total Students</h3>
+                        <p>120</p>
+                    </article>
+
+                    <article class="instructor-stat-card">
+                        <h3>Grades Entered</h3>
+                        <p>85</p>
+                    </article>
+
+                    <article class="instructor-stat-card">
+                        <h3>Pending Grades</h3>
+                        <p>35</p>
+                    </article>
+
+                </section>
+
+                <!-- Assigned Courses -->
+                <section class="instructor-section">
+
+                    <h2>My Assigned Courses</h2>
+
+                    <p>
+                        Below are the courses currently assigned to you.
+                    </p>
+
+                    <div class="instructor-table-wrapper">
+
+                        <table class="instructor-table">
+
+                            <caption>
+                                Assigned Courses (Demonstration Data)
+                            </caption>
+
+                            <thead>
+                                <tr>
+                                    <th>Course Code</th>
+                                    <th>Course Title</th>
+                                    <th>Credit Hours</th>
+                                    <th>Number of Students</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td><strong>CS301</strong></td>
+                                    <td>Data Structures and Algorithms</td>
+                                    <td>3</td>
+                                    <td>45</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>CS302</strong></td>
+                                    <td>Database Systems</td>
+                                    <td>3</td>
+                                    <td>40</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>IT201</strong></td>
+                                    <td>Web Programming</td>
+                                    <td>3</td>
+                                    <td>35</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+                <!-- Quick Actions -->
+                <section class="instructor-section">
+
+                    <h2>Quick Actions</h2>
+
+                    <p>
+                        Use these shortcuts to manage student grades.
+                    </p>
+
+                    <div class="instructor-form-actions">
+
+                        <a href="enter-grades.html"
+                           class="instructor-button instructor-button-success">
+                            Enter Student Grades
+                        </a>
+
+                        <a href="grade-records.html"
+                           class="instructor-button">
+                            View Grade Records
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <p>
+                    &copy; 2026 Student Grading Management System.
+                    Haramaya University.
+                </p>
+            </footer>
+
+        </div>
+
     </div>
 
-    <header>
-        <h1>Student Grading Management System</h1>
-        <h2>Instructor Dashboard</h2>
-        <p>Welcome, Instructor</p>
-    </header>
 
-    <nav>
-        <ul>
-            <li><a href="../../index.html">Home</a></li>
-            <li><a href="instructor-dashboard.html">Dashboard</a></li>
-            <li><a href="enter-grades.html">Enter Grades</a></li>
-            <li><a href="grade-records.html">Grade Records</a></li>
-            <li><a href="../Authentication/login.html">Logout</a></li>
-        </ul>
-    </nav>
-
-    <main>
-
-        <section>
-            <h2>Teaching Overview</h2>
-
-            <article>
-                <h3>Assigned Courses</h3>
-                <p>3</p>
-            </article>
-
-            <article>
-                <h3>Students</h3>
-                <p>120</p>
-            </article>
-
-            <article>
-                <h3>Grades Entered</h3>
-                <p>85</p>
-            </article>
-
-            <article>
-                <h3>Pending Grades</h3>
-                <p>35</p>
-            </article>
-        </section>
-
-        <section>
-            <h2>My Assigned Courses</h2>
-
-            <table border="1">
-                <caption>Assigned Courses (Demonstration Data)</caption>
-
-                <thead>
-                    <tr>
-                        <th>Course Code</th>
-                        <th>Course Title</th>
-                        <th>Credit Hours</th>
-                        <th>Number of Students</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td>CS301</td>
-                        <td>Data Structures and Algorithms</td>
-                        <td>3</td>
-                        <td>45</td>
-                    </tr>
-
-                    <tr>
-                        <td>CS302</td>
-                        <td>Database Systems</td>
-                        <td>3</td>
-                        <td>40</td>
-                    </tr>
-
-                    <tr>
-                        <td>IT201</td>
-                        <td>Web Programming</td>
-                        <td>3</td>
-                        <td>35</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-        <section>
-            <h2>Quick Actions</h2>
-
-            <ul>
-                <li><a href="enter-grades.html">Enter Student Grades</a></li>
-                <li><a href="grade-records.html">View Grade Records</a></li>
-            </ul>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Student Grading Management System</p>
-        <p>Haramaya University</p>
-    </footer>
-
+    <script src="../../Assets/JS/Main.js" defer></script>
+    <script src="../../Assets/JS/Instructor.js" defer></script>
 </body>
 </html>

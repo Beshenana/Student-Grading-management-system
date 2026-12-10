@@ -4,166 +4,294 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Manage Users - SGMS</title>
+
+    <link rel="stylesheet" href="../../Assets/CSS/Style.css">
+    <link rel="stylesheet" href="../../Assets/CSS/Admin.css">
 </head>
-<body>
 
-    <header>
-        <h1>Student Grading Management System</h1>
-        <h2>Manage System Users</h2>
-    </header>
+<body class="admin-page">
 
-    <nav>
-        <ul>
-            <li><a href="../../index.html">Home</a></li>
-            <li><a href="admin-dashboard.html">Dashboard</a></li>
-            <li><a href="manage-students.html">Manage Students</a></li>
-            <li><a href="manage-instructors.html">Manage Instructors</a></li>
-            <li><a href="manage-courses.html">Manage Courses</a></li>
-            <li><a href="manage-users.html">Manage Users</a></li>
-            <li><a href="../Authentication/login.html">Logout</a></li>
-        </ul>
-    </nav>
+    <div class="admin-layout">
 
-    <main>
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
 
-        <section>
-            <h2>User Account Overview</h2>
+            <div class="sidebar-brand">
+                <img src="../../Assets/Images/Logo.jpg"
+                     alt="SGMS Logo"
+                     width="75"
+                     height="75">
 
-            <article>
-                <h3>Total User Accounts</h3>
-                <p>536</p>
-            </article>
+                <h2>SGMS Admin</h2>
+                <p>Haramaya University</p>
+            </div>
 
-            <article>
-                <h3>Active Accounts</h3>
-                <p>530</p>
-            </article>
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="manage-students.html">Manage Students</a>
+                <a href="manage-instructors.html">Manage Instructors</a>
+                <a href="manage-courses.html">Manage Courses</a>
+                <a href="manage-users.html" class="active">Manage Users</a>
+                <a href="../../index.html">Home</a>
+                <a href="../Authentication/login.html">Logout</a>
+            </nav>
 
-            <article>
-                <h3>Suspended Accounts</h3>
-                <p>6</p>
-            </article>
-        </section>
+        </aside>
 
-        <section>
-            <h2>System User Accounts</h2>
+        <!-- Main Content -->
+        <div class="admin-main">
 
-            <p>
-                View registered users, their assigned roles, and account statuses.
-            </p>
+            <header class="admin-topbar">
+                <h1>Manage System Users</h1>
 
-            <table border="1">
-                <caption>User Accounts (Demonstration Data)</caption>
+                <div class="admin-profile">
+                    Administrator | SGMS
+                </div>
+            </header>
 
-                <thead>
-                    <tr>
-                        <th>User ID</th>
-                        <th>Full Name</th>
-                        <th>Username</th>
-                        <th>Email</th>
-                        <th>Role</th>
-                        <th>Account Status</th>
-                        <th>Action</th>
-                    </tr>
-                </thead>
+            <main class="admin-content">
 
-                <tbody>
-                    <tr>
-                        <td>U001</td>
-                        <td>Admin User</td>
-                        <td>admin01</td>
-                        <td>admin@example.com</td>
-                        <td>Administrator</td>
-                        <td>Active</td>
-                        <td>
-                            <button type="button" disabled>Protected Account</button>
-                        </td>
-                    </tr>
+                <!-- Welcome Section -->
+                <section class="admin-welcome">
+                    <h2>User Account Management</h2>
 
-                    <tr>
-                        <td>U002</td>
-                        <td>Mohammed Ali</td>
-                        <td>mohammed01</td>
-                        <td>mohammed@example.com</td>
-                        <td>Instructor</td>
-                        <td>Active</td>
-                        <td>
-                            <button type="button">Suspend</button>
-                        </td>
-                    </tr>
+                    <p>
+                        Monitor registered accounts, manage account
+                        statuses, and review system user roles.
+                    </p>
+                </section>
 
-                    <tr>
-                        <td>U003</td>
-                        <td>Abebe Bekele</td>
-                        <td>abebe01</td>
-                        <td>abebe@example.com</td>
-                        <td>Student</td>
-                        <td>Active</td>
-                        <td>
-                            <button type="button">Suspend</button>
-                        </td>
-                    </tr>
+                <!-- Account Overview -->
+                <section class="admin-section">
 
-                    <tr>
-                        <td>U004</td>
-                        <td>Hana Bekele</td>
-                        <td>hana01</td>
-                        <td>hana@example.com</td>
-                        <td>Student</td>
-                        <td>Suspended</td>
-                        <td>
-                            <button type="button">Activate</button>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+                    <h2>User Account Overview</h2>
 
-        <section>
-            <h2>User Role Information</h2>
+                    <div class="dashboard-stats">
 
-            <table border="1">
-                <thead>
-                    <tr>
-                        <th>Role</th>
-                        <th>Responsibilities</th>
-                    </tr>
-                </thead>
+                        <article class="stat-card">
+                            <h3>Total User Accounts</h3>
+                            <p>536</p>
+                        </article>
 
-                <tbody>
-                    <tr>
-                        <td>Administrator</td>
-                        <td>
-                            Manage system users, verify account requests,
-                            manage courses, and oversee the system.
-                        </td>
-                    </tr>
+                        <article class="stat-card">
+                            <h3>Active Accounts</h3>
+                            <p>530</p>
+                        </article>
 
-                    <tr>
-                        <td>Instructor</td>
-                        <td>
-                            Enter and manage grades for assigned courses.
-                        </td>
-                    </tr>
+                        <article class="stat-card">
+                            <h3>Suspended Accounts</h3>
+                            <p>6</p>
+                        </article>
 
-                    <tr>
-                        <td>Student</td>
-                        <td>
-                            View academic results, grade reports,
-                            and submit grade review requests.
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+                    </div>
 
-    </main>
+                </section>
 
-    <footer>
-        <p>&copy; 2026 Student Grading Management System</p>
-        <p>Haramaya University</p>
-    </footer>
+                <!-- System User Accounts -->
+                <section class="admin-section">
 
+                    <h2>System User Accounts</h2>
+
+                    <p>
+                        View registered users, their assigned roles,
+                        and account statuses.
+                    </p>
+
+                    <div class="table-wrapper">
+
+                        <table class="admin-table">
+
+                            <caption>
+                                User Accounts (Demonstration Data)
+                            </caption>
+
+                            <thead>
+                                <tr>
+                                    <th>User ID</th>
+                                    <th>Full Name</th>
+                                    <th>Username</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Account Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>U001</td>
+                                    <td>Admin User</td>
+                                    <td>admin01</td>
+                                    <td>admin@example.com</td>
+                                    <td>Administrator</td>
+
+                                    <td>
+                                        <span class="status status-approved">
+                                            Active
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button type="button"
+                                                class="admin-button"
+                                                disabled>
+                                            Protected Account
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>U002</td>
+                                    <td>Mohammed Ali</td>
+                                    <td>mohammed01</td>
+                                    <td>mohammed@example.com</td>
+                                    <td>Instructor</td>
+
+                                    <td>
+                                        <span class="status status-approved">
+                                            Active
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button type="button"
+                                                class="admin-button admin-button-danger">
+                                            Suspend
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>U003</td>
+                                    <td>Abebe Bekele</td>
+                                    <td>abebe01</td>
+                                    <td>abebe@example.com</td>
+                                    <td>Student</td>
+
+                                    <td>
+                                        <span class="status status-approved">
+                                            Active
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button type="button"
+                                                class="admin-button admin-button-danger">
+                                            Suspend
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>U004</td>
+                                    <td>Hana Bekele</td>
+                                    <td>hana01</td>
+                                    <td>hana@example.com</td>
+                                    <td>Student</td>
+
+                                    <td>
+                                        <span class="status status-rejected">
+                                            Suspended
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <button type="button"
+                                                class="admin-button admin-button-success">
+                                            Activate
+                                        </button>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+                <!-- User Role Information -->
+                <section class="admin-section">
+
+                    <h2>User Role Information</h2>
+
+                    <p>
+                        The system uses three primary roles with
+                        different access permissions.
+                    </p>
+
+                    <div class="table-wrapper">
+
+                        <table class="admin-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Role</th>
+                                    <th>Responsibilities</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>
+                                        <strong>Administrator</strong>
+                                    </td>
+
+                                    <td>
+                                        Manage system users, verify account
+                                        requests, manage courses, and
+                                        oversee the system.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <strong>Instructor</strong>
+                                    </td>
+
+                                    <td>
+                                        Enter and manage grades for
+                                        assigned courses.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <strong>Student</strong>
+                                    </td>
+
+                                    <td>
+                                        View academic results, grade reports,
+                                        and submit grade review requests.
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+            <footer class="main-footer">
+                <p>&copy; 2026 Student Grading Management System</p>
+                <p>Haramaya University</p>
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <script src="../../Assets/JS/Main.js" defer></script>
+    <script src="../../Assets/JS/Admin.js" defer></script>
 </body>
 </html>

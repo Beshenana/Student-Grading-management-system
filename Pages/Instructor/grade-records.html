@@ -4,89 +4,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Grade Records - SGMS</title>
+
+    <link rel="stylesheet" href="../../Assets/CSS/Style.css">
+    <link rel="stylesheet" href="../../Assets/CSS/Instructor.css">
 </head>
-<body>
 
-    <header>
-        <h1>Student Grading Management System</h1>
-        <h2>Student Grade Records</h2>
-    </header>
+<body class="instructor-page">
 
-    <nav>
-        <ul>
-            <li><a href="../../index.html">Home</a></li>
-            <li><a href="instructor-dashboard.html">Dashboard</a></li>
-            <li><a href="enter-grades.html">Enter Grades</a></li>
-            <li><a href="grade-records.html">Grade Records</a></li>
-            <li><a href="../Authentication/login.html">Logout</a></li>
-        </ul>
-    </nav>
+    <div class="instructor-layout">
 
-    <main>
+        <!-- Sidebar -->
+        <aside class="instructor-sidebar">
 
-        <section>
-            <h2>Grade Records</h2>
+            <div class="sidebar-brand">
+                <img src="../../Assets/Images/Logo.jpg"
+                     alt="SGMS Logo">
 
-            <table border="1">
-                <caption>Student Results (Demonstration Data)</caption>
+                <h2>SGMS Instructor</h2>
+                <p>Haramaya University</p>
+            </div>
 
-                <thead>
-                    <tr>
-                        <th>Student ID</th>
-                        <th>Student Name</th>
-                        <th>Course Code</th>
-                        <th>Assignment</th>
-                        <th>Quiz</th>
-                        <th>Midterm</th>
-                        <th>Final Exam</th>
-                        <th>Total</th>
-                    </tr>
-                </thead>
+            <nav class="sidebar-nav">
+                <a href="instructor-dashboard.html">Dashboard</a>
+                <a href="enter-grades.html">Enter Grades</a>
+                <a href="grade-records.html" class="active">Grade Records</a>
+                <a href="../../index.html">Home</a>
+                <a href="../Authentication/login.html">Logout</a>
+            </nav>
 
-                <tbody>
-                    <tr>
-                        <td>HU001</td>
-                        <td>Abebe Bekele</td>
-                        <td>CS301</td>
-                        <td>8</td>
-                        <td>9</td>
-                        <td>25</td>
-                        <td>42</td>
-                        <td>84</td>
-                    </tr>
+        </aside>
 
-                    <tr>
-                        <td>HU002</td>
-                        <td>Almaz Kebede</td>
-                        <td>CS301</td>
-                        <td>9</td>
-                        <td>8</td>
-                        <td>27</td>
-                        <td>45</td>
-                        <td>89</td>
-                    </tr>
+        <!-- Main Content -->
+        <div class="instructor-main">
 
-                    <tr>
-                        <td>HU003</td>
-                        <td>Hassan Ahmed</td>
-                        <td>CS302</td>
-                        <td>7</td>
-                        <td>8</td>
-                        <td>22</td>
-                        <td>38</td>
-                        <td>75</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+            <header class="instructor-topbar">
+                <h1>Student Grade Records</h1>
 
-    </main>
+                <div class="instructor-profile">
+                    Instructor | SGMS
+                </div>
+            </header>
 
-    <footer>
-        <p>&copy; 2026 Student Grading Management System</p>
-        <p>Haramaya University</p>
-    </footer>
+            <main class="instructor-content">
 
+                <!-- Welcome Section -->
+                <section class="instructor-welcome">
+                    <h2>Academic Grade Records</h2>
+
+                    <p>
+                        Review student assessment marks and final
+                        results for your assigned courses.
+                    </p>
+                </section>
+
+                <!-- Grade Records Table -->
+                <section class="instructor-section">
+
+                    <h2>Grade Records</h2>
+
+                    <p>
+                        The following table contains demonstration
+                        student results.
+                    </p>
+
+                    <div class="instructor-table-wrapper">
+
+                        <table class="instructor-table">
+
+                            <caption>Student Results (Demonstration Data)</caption>
+
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Student Name</th>
+                                    <th>Course Code</th>
+                                    <th>Assignment</th>
+                                    <th>Quiz</th>
+                                    <th>Midterm</th>
+                                    <th>Final Exam</th>
+                                    <th>Total</th>
+                                    <th>Grade</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>HU001</td>
+                                    <td>Abebe Bekele</td>
+                                    <td>CS301</td>
+                                    <td>8</td>
+                                    <td>9</td>
+                                    <td>25</td>
+                                    <td>42</td>
+                                    <td><strong>84</strong></td>
+                                    <td>A</td>
+                                </tr>
+
+                                <tr>
+                                    <td>HU002</td>
+                                    <td>Almaz Kebede</td>
+                                    <td>CS301</td>
+                                    <td>9</td>
+                                    <td>8</td>
+                                    <td>27</td>
+                                    <td>45</td>
+                                    <td><strong>89</strong></td>
+                                    <td>A</td>
+                                </tr>
+
+                                <tr>
+                                    <td>HU003</td>
+                                    <td>Hassan Ahmed</td>
+                                    <td>CS302</td>
+                                    <td>7</td>
+                                    <td>8</td>
+                                    <td>22</td>
+                                    <td>38</td>
+                                    <td><strong>75</strong></td>
+                                    <td>B</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+            <footer class="main-footer">
+                <p>&copy; 2026 Student Grading Management System</p>
+                <p>Haramaya University</p>
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <script src="../../Assets/JS/Main.js" defer></script>
+    <script src="../../Assets/JS/Instructor.js" defer></script>
 </body>
 </html>

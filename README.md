@@ -30,6 +30,7 @@ This project is being developed as a Web Programming course project at Haramaya 
 - Manage courses
 - Manage users
 
+
 ### 3. Instructor
 - Instructor dashboard
 - Enter student grades
@@ -40,6 +41,7 @@ This project is being developed as a Web Programming course project at Haramaya 
 - View academic results
 - View grade reports
 - Submit grade review requests
+
 
 ## Technologies
 
@@ -77,7 +79,6 @@ SGMS/
 3. JavaScript functionality and validation.
 4. PHP backend development.
 5. MySQL database integration and testing.
-
 ## Academic Project
 
 Developed as a Web Programming course project at Haramaya University.

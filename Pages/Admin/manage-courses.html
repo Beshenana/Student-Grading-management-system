@@ -4,149 +4,218 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Manage Courses - SGMS</title>
+
+    <link rel="stylesheet" href="../../Assets/CSS/Style.css">
+    <link rel="stylesheet" href="../../Assets/CSS/Admin.css">
 </head>
-<body>
 
-    <header>
-        <h1>Student Grading Management System</h1>
-        <h2>Manage Courses</h2>
-    </header>
+<body class="admin-page">
 
-    <nav>
-        <ul>
-            <li><a href="../../index.html">Home</a></li>
-            <li><a href="admin-dashboard.html">Dashboard</a></li>
-            <li><a href="manage-students.html">Manage Students</a></li>
-            <li><a href="manage-instructors.html">Manage Instructors</a></li>
-            <li><a href="manage-courses.html">Manage Courses</a></li>
-            <li><a href="manage-users.html">Manage Users</a></li>
-            <li><a href="../Authentication/login.html">Logout</a></li>
-        </ul>
-    </nav>
+    <div class="admin-layout">
 
-    <main>
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
 
-        <section>
-            <h2>Create New Course</h2>
+            <div class="sidebar-brand">
+                <img src="../../Assets/Images/Logo.jpg"
+                     alt="SGMS Logo"
+                     width="75"
+                     height="75">
 
-            <form action="#" method="post">
+                <h2>SGMS Admin</h2>
+                <p>Haramaya University</p>
+            </div>
 
-                <p>
-                    <label for="course-code">Course Code:</label>
-                    <input type="text" id="course-code"
-                           name="course_code" required>
-                </p>
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="manage-students.html">Manage Students</a>
+                <a href="manage-instructors.html">Manage Instructors</a>
+                <a href="manage-courses.html" class="active">Manage Courses</a>
+                <a href="manage-users.html">Manage Users</a>
+                <a href="../../index.html">Home</a>
+                <a href="../Authentication/login.html">Logout</a>
+            </nav>
 
-                <p>
-                    <label for="course-title">Course Title:</label>
-                    <input type="text" id="course-title"
-                           name="course_title" required>
-                </p>
+        </aside>
 
-                <p>
-                    <label for="credit-hour">Credit Hours:</label>
-                    <input type="number" id="credit-hour"
-                           name="credit_hour" min="1" required>
-                </p>
+        <!-- Main Content -->
+        <div class="admin-main">
 
-                <p>
-                    <label for="department">Department:</label>
-                    <input type="text" id="department"
-                           name="department" required>
-                </p>
+            <header class="admin-topbar">
+                <h1>Manage Courses</h1>
+                <div class="admin-profile">Administrator | SGMS</div>
+            </header>
 
-                <button type="submit">Create Course</button>
-                <button type="reset">Clear Form</button>
+            <main class="admin-content">
 
-            </form>
-        </section>
+                <section class="admin-welcome">
+                    <h2>Course Management</h2>
+                    <p>
+                        Create academic courses, assign approved instructors,
+                        and manage course records.
+                    </p>
+                </section>
 
-        <section>
-            <h2>Assign Course to Instructor</h2>
+                <!-- Create Course -->
+                <section class="admin-section">
 
-            <p>
-                Assign available courses to approved instructors.
-            </p>
+                    <h2>Create New Course</h2>
 
-            <form action="#" method="post">
+                    <form action="#" method="post" class="admin-form">
 
-                <p>
-                    <label for="course">Select Course:</label>
-                    <select id="course" name="course_id" required>
-                        <option value="">-- Select Course --</option>
-                        <option value="CS301">Data Structures and Algorithms</option>
-                        <option value="CS302">Database Systems</option>
-                        <option value="IT201">Web Programming</option>
-                    </select>
-                </p>
+                        <div class="admin-form-group">
+                            <label for="course-code">Course Code:</label>
+                            <input type="text" id="course-code"
+                                   name="course_code" required
+                                   placeholder="Example: CS301">
+                        </div>
 
-                <p>
-                    <label for="instructor">Select Instructor:</label>
-                    <select id="instructor" name="instructor_id" required>
-                        <option value="">-- Select Instructor --</option>
-                        <option value="INS001">Mohammed Ali</option>
-                        <option value="INS002">Abebe Tadesse</option>
-                    </select>
-                </p>
+                        <div class="admin-form-group">
+                            <label for="course-title">Course Title:</label>
+                            <input type="text" id="course-title"
+                                   name="course_title" required
+                                   placeholder="Enter course title">
+                        </div>
 
-                <button type="submit">Assign Course</button>
-                <button type="reset">Clear Form</button>
+                        <div class="admin-form-group">
+                            <label for="credit-hour">Credit Hours:</label>
+                            <input type="number" id="credit-hour"
+                                   name="credit_hour" min="1" required>
+                        </div>
 
-            </form>
-        </section>
+                        <div class="admin-form-group">
+                            <label for="department">Department:</label>
+                            <input type="text" id="department"
+                                   name="department" required
+                                   placeholder="Enter department">
+                        </div>
 
-        <section>
-            <h2>Available Courses</h2>
+                        <button type="submit" class="admin-button">
+                            Create Course
+                        </button>
 
-            <table border="1">
-                <caption>Course Records (Demonstration Data)</caption>
+                        <button type="reset" class="admin-button">
+                            Clear Form
+                        </button>
 
-                <thead>
-                    <tr>
-                        <th>Course Code</th>
-                        <th>Course Title</th>
-                        <th>Credit Hours</th>
-                        <th>Department</th>
-                        <th>Assigned Instructor</th>
-                    </tr>
-                </thead>
+                    </form>
 
-                <tbody>
-                    <tr>
-                        <td>CS301</td>
-                        <td>Data Structures and Algorithms</td>
-                        <td>3</td>
-                        <td>Computer Science</td>
-                        <td>Mohammed Ali</td>
-                    </tr>
+                </section>
 
-                    <tr>
-                        <td>CS302</td>
-                        <td>Database Systems</td>
-                        <td>3</td>
-                        <td>Computer Science</td>
-                        <td>Abebe Tadesse</td>
-                    </tr>
+                <!-- Assign Course -->
+                <section class="admin-section">
 
-                    <tr>
-                        <td>IT201</td>
-                        <td>Web Programming</td>
-                        <td>3</td>
-                        <td>Information Technology</td>
-                        <td>Not Assigned</td>
-                    </tr>
-                </tbody>
-            </table>
+                    <h2>Assign Course to Instructor</h2>
 
-        </section>
+                    <p>
+                        Assign available courses to approved instructors.
+                    </p>
 
-    </main>
+                    <form action="#" method="post" class="admin-form">
 
-    <footer>
-        <p>&copy; 2026 Student Grading Management System</p>
-        <p>Haramaya University</p>
-    </footer>
+                        <div class="admin-form-group">
+                            <label for="course">Select Course:</label>
 
+                            <select id="course" name="course_id" required>
+                                <option value="">-- Select Course --</option>
+                                <option value="CS301">Data Structures and Algorithms</option>
+                                <option value="CS302">Database Systems</option>
+                                <option value="IT201">Web Programming</option>
+                            </select>
+                        </div>
+
+                        <div class="admin-form-group">
+                            <label for="instructor">Select Instructor:</label>
+
+                            <select id="instructor" name="instructor_id" required>
+                                <option value="">-- Select Instructor --</option>
+                                <option value="INS003">Hassan Ahmed</option>
+                                <option value="INS004">Fatuma Ali</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="admin-button admin-button-success">
+                            Assign Course
+                        </button>
+
+                        <button type="reset" class="admin-button">
+                            Clear Form
+                        </button>
+
+                    </form>
+
+                </section>
+
+                <!-- Available Courses -->
+                <section class="admin-section">
+
+                    <h2>Available Courses</h2>
+
+                    <div class="table-wrapper">
+
+                        <table class="admin-table">
+
+                            <caption>Course Records (Demonstration Data)</caption>
+
+                            <thead>
+                                <tr>
+                                    <th>Course Code</th>
+                                    <th>Course Title</th>
+                                    <th>Credit Hours</th>
+                                    <th>Department</th>
+                                    <th>Assigned Instructor</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>CS301</td>
+                                    <td>Data Structures and Algorithms</td>
+                                    <td>3</td>
+                                    <td>Computer Science</td>
+                                    <td>Hassan Ahmed</td>
+                                </tr>
+
+                                <tr>
+                                    <td>CS302</td>
+                                    <td>Database Systems</td>
+                                    <td>3</td>
+                                    <td>Computer Science</td>
+                                    <td>Fatuma Ali</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IT201</td>
+                                    <td>Web Programming</td>
+                                    <td>3</td>
+                                    <td>Information Technology</td>
+                                    <td>Not Assigned</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+            <footer class="main-footer">
+                <p>&copy; 2026 Student Grading Management System</p>
+                <p>Haramaya University</p>
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <script src="../../Assets/JS/Main.js" defer></script>
+    <script src="../../Assets/JS/Admin.js" defer></script>
 </body>
 </html>
