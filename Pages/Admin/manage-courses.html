@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="../../Assets/CSS/Admin.css">
 </head>
 
-<body class="admin-page">
+<body data-required-role="admin" class="admin-page">
 
     <div class="admin-layout">
 
@@ -63,33 +63,47 @@
 
                     <h2>Create New Course</h2>
 
-                    <form action="#" method="post" class="admin-form">
+                    <form id="createCourseForm"
+                          action="#"
+                          method="post"
+                          class="admin-form">
 
                         <div class="admin-form-group">
                             <label for="course-code">Course Code:</label>
-                            <input type="text" id="course-code"
-                                   name="course_code" required
+                            <input type="text"
+                                   id="course-code"
+                                   name="course_code"
+                                   required
                                    placeholder="Example: CS301">
                         </div>
 
                         <div class="admin-form-group">
                             <label for="course-title">Course Title:</label>
-                            <input type="text" id="course-title"
-                                   name="course_title" required
+                            <input type="text"
+                                   id="course-title"
+                                   name="course_name"
+                                   required
                                    placeholder="Enter course title">
                         </div>
 
                         <div class="admin-form-group">
                             <label for="credit-hour">Credit Hours:</label>
-                            <input type="number" id="credit-hour"
-                                   name="credit_hour" min="1" required>
+                            <input type="number"
+                                   id="credit-hour"
+                                   name="credit_hours"
+                                   min="1"
+                                   max="255"
+                                   required>
                         </div>
 
                         <div class="admin-form-group">
                             <label for="department">Department:</label>
-                            <input type="text" id="department"
-                                   name="department" required
-                                   placeholder="Enter department">
+                            <select id="department"
+                                    name="department_id"
+                                    required>
+                                <option value="">-- Select Department --</option>
+                                <option value="1">Computer Science</option>
+                            </select>
                         </div>
 
                         <button type="submit" class="admin-button">
@@ -113,30 +127,33 @@
                         Assign available courses to approved instructors.
                     </p>
 
-                    <form action="#" method="post" class="admin-form">
+                    <form id="assignCourseForm"
+                          action="#"
+                          method="post"
+                          class="admin-form">
 
                         <div class="admin-form-group">
                             <label for="course">Select Course:</label>
 
-                            <select id="course" name="course_id" required>
+                            <select id="course"
+                                    name="course_id"
+                                    required>
                                 <option value="">-- Select Course --</option>
-                                <option value="CS301">Data Structures and Algorithms</option>
-                                <option value="CS302">Database Systems</option>
-                                <option value="IT201">Web Programming</option>
                             </select>
                         </div>
 
                         <div class="admin-form-group">
                             <label for="instructor">Select Instructor:</label>
 
-                            <select id="instructor" name="instructor_id" required>
+                            <select id="instructor"
+                                    name="instructor_id"
+                                    required>
                                 <option value="">-- Select Instructor --</option>
-                                <option value="INS003">Hassan Ahmed</option>
-                                <option value="INS004">Fatuma Ali</option>
                             </select>
                         </div>
 
-                        <button type="submit" class="admin-button admin-button-success">
+                        <button type="submit"
+                                class="admin-button admin-button-success">
                             Assign Course
                         </button>
 
@@ -157,7 +174,7 @@
 
                         <table class="admin-table">
 
-                            <caption>Course Records (Demonstration Data)</caption>
+                            <caption>Course Records</caption>
 
                             <thead>
                                 <tr>
@@ -169,30 +186,12 @@
                                 </tr>
                             </thead>
 
-                            <tbody>
+                            <tbody id="coursesTableBody">
 
                                 <tr>
-                                    <td>CS301</td>
-                                    <td>Data Structures and Algorithms</td>
-                                    <td>3</td>
-                                    <td>Computer Science</td>
-                                    <td>Hassan Ahmed</td>
-                                </tr>
-
-                                <tr>
-                                    <td>CS302</td>
-                                    <td>Database Systems</td>
-                                    <td>3</td>
-                                    <td>Computer Science</td>
-                                    <td>Fatuma Ali</td>
-                                </tr>
-
-                                <tr>
-                                    <td>IT201</td>
-                                    <td>Web Programming</td>
-                                    <td>3</td>
-                                    <td>Information Technology</td>
-                                    <td>Not Assigned</td>
+                                    <td colspan="5">
+                                        Loading course records...
+                                    </td>
                                 </tr>
 
                             </tbody>
@@ -214,8 +213,9 @@
 
     </div>
 
-
     <script src="../../Assets/JS/Main.js" defer></script>
     <script src="../../Assets/JS/Admin.js" defer></script>
+    <script src="../../Assets/JS/AuthGuard.js"></script>
+
 </body>
 </html>
